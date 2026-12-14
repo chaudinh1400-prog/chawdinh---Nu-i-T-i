@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff2d8">
+  <title>Nuôi Tôi — Quỹ chống đói cấp bách</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap topbar">
+    <div class="logo"><span>🍚</span> NUÔI TÔI</div>
+    <div class="tag">🚨 DỰ ÁN CHỐNG ĐÓI</div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">BẢN TIN KHẨN CẤP • CẦN ĐƯỢC CỨU ĐÓI</span>
+      <h1>NUÔI <span class="highlight">TÔI</span> ĐI.</h1>
+      <p>Ví tôi đang trong trạng thái “không có gì ngoài tình yêu thương”. Một sự hỗ trợ nhỏ của bạn có thể giúp tôi tiến gần hơn tới… một bữa ăn tử tế. 🥹</p>
+      <div class="actions">
+        <button class="btn primary" data-feed="feed">🍜 FEED ME NGAY</button>
+        <a class="btn" href="#donate">💸 CỨU TRỢ TÀI CHÍNH</a>
+      </div>
+    </section>
+
+    <div class="section-title"><h2>Tình trạng hiện tại</h2><span>Được cập nhật theo độ đói (ước tính)</span></div>
+    <section class="grid">
+      <article class="card hungry-card">
+        <div class="face" id="face"></div>
+        <h3 id="statusTitle"></h3>
+        <p id="statusText"></p>
+        <div class="meter"><div id="hungerBar"></div></div>
+        <div class="meter-label"><span>Chỉ số no bụng</span><span id="hungerValue"></span></div>
+        <div class="actions"><button class="btn yellow" data-feed="snack">🍪 Cho miếng bánh</button></div>
+      </article>
+      <article class="card quote">
+        <div class="big">💬</div>
+        <blockquote>“Tiền không mua được hạnh phúc, nhưng mua được trà sữa. Mà trà sữa thì…”</blockquote>
+        <small>— Một chiếc bụng đang lên tiếng</small>
+      </article>
+    </section>
+
+    <div class="section-title"><h2>Chọn món cho tôi 🍽️</h2><span>Bấm vào món để hiện mã QR chuyển tiền</span></div>
+    <section class="menu" id="menuList"></section>
+
+    <div class="section-title" id="donate"><h2>Trạm tiếp tế yêu thương 💖</h2><span>Mọi đóng góp đều tự nguyện</span></div>
+    <section class="card donate">
+      <div>
+        <h3>Một ly trà sữa cũng là một niềm hy vọng!</h3>
+        <p>Nếu bạn muốn ủng hộ thật, hãy thay thông tin mẫu bên dưới bằng thông tin thanh toán của chính bạn. Đừng chuyển tiền nếu bạn chưa xác minh đúng người nhận nhé.</p>
+        <div class="bank-info" id="bankList"></div>
+        <div class="note" id="bankNote"></div>
+      </div>
+      <div class="qr">
+        <div id="mainQr"></div>
+        <strong>MÃ QR CHUYỂN KHOẢN</strong>
+        <small>Quét mã bằng ứng dụng ngân hàng để chuyển khoản. Vui lòng kiểm tra đúng tên người nhận trước khi xác nhận.</small>
+      </div>
+    </section>
+
+    <div class="section-title"><h2>Lời nhắn từ các nhà hảo tâm</h2><span>Góc vui vẻ, không phải giao dịch thật</span></div>
+    <section class="wall" id="wall"></section>
+  </main>
+
+  <footer class="wrap">
+    <strong>NUÔI TÔI © 2026</strong><br>
+    Được xây dựng bằng sự hài hước và một chiếc bụng đói.<br>
+    Không có chiếc ví nào bị tổn thương trong quá trình tạo website này. ✨
+  </footer>
+
+  <div class="overlay" id="overlay">
+    <div class="modal" role="dialog" aria-modal="true">
+      <button class="close" data-close aria-label="Đóng">×</button>
+      <h3 id="mTitle"></h3>
+      <p class="amount" id="mAmount"></p>
+      <div class="qrbox" id="mQr"></div>
+      <div class="bank-info" id="mBank"></div>
+      <button class="btn primary" data-done>Đã chuyển rùi nha! ❤️</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
